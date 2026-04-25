@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pillager Outpost</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+body{
+margin:0;
+font-family:'Press Start 2P',cursive;
+background:linear-gradient(#6c5ce7 0%,#6c5ce7 40%,#2d3436 40%,#2d3436 100%);
+color:white;
+text-align:center;
+}
+.overlay{
+background:rgba(0,0,0,0.6);
+min-height:100vh;
+padding:20px;
+}
+h1{
+font-size:18px;
+text-shadow:3px 3px #000;
+}
+.seed{
+font-size:10px;
+margin-bottom:20px;
+}
+.coord{
+background:#636e72;
+margin:10px auto;
+padding:12px;
+width:320px;
+display:flex;
+justify-content:space-between;
+border:3px solid #2d3436;
+}
+.copy{
+font-family:inherit;
+background:#d63031;
+border:none;
+color:white;
+padding:6px;
+cursor:pointer;
+}
+</style>
+</head>
+<body>
+<div class="overlay">
+
+<h1>🏴 Pillager Outpost</h1>
+<div class="seed">Seed: 2988260544902735615</div>
+
+<div class="coord"><span>504, 488</span><button class="copy" onclick="copy('504, 488')">Copiar</button></div>
+<div class="coord"><span>72, -968</span><button class="copy" onclick="copy('72, -968')">Copiar</button></div>
+<div class="coord"><span>1656, 152</span><button class="copy" onclick="copy('1656, 152')">Copiar</button></div>
+<div class="coord"><span>552, -3352</span><button class="copy" onclick="copy('552, -3352')">Copiar</button></div>
+<div class="coord"><span>1976, -4824</span><button class="copy" onclick="copy('1976, -4824')">Copiar</button></div>
+<div class="coord"><span>-2376, 1832</span><button class="copy" onclick="copy('-2376, 1832')">Copiar</button></div>
+<div class="coord"><span>-3432, 504</span><button class="copy" onclick="copy('-3432, 504')">Copiar</button></div>
+<div class="coord"><span>-1976, -2264</span><button class="copy" onclick="copy('-1976, -2264')">Copiar</button></div>
+<div class="coord"><span>-3384, -4856</span><button class="copy" onclick="copy('-3384, -4856')">Copiar</button></div>
+<div class="coord"><span>-2056, -5576</span><button class="copy" onclick="copy('-2056, -5576')">Copiar</button></div>
+
+</div>
+
+<script>
+function copy(text){
+navigator.clipboard.writeText(text);
+}
+</script>
+
+</body>
+</html>
